@@ -11,4 +11,14 @@ Razmisljala sam da li u tom trenutku da uklonim pojavljivanje novih virusa, medj
 Ukoliko se dodirne eritrocit igra se zaustavlja i na ekranu se ispisuje skor i odredjena poruka u zavisnosti od dobijenog broja poena.  
 Boje su vecinom nijanse crvene i roze, jer se nalazimo u krvnom sudu.  
 Igra naravno ubrzava vremenom.  
-Moguce je pauzirati u bilo kom trenutku trajanja igre.  
+Moguce je pauzirati u bilo kom trenutku trajanja igre. 
+Igra se automatski pokrece u fullsreen-u.  
+U nastavku je nekoliko slika ekrana koje su jako lose, jer sam ih slikala van fullscreen-a, posto iz nekog razloga screenshot nije radio kada je igra preko celog ekrana. 
+
+![progres prvi deo](https://raw.githubusercontent.com/MATF-RG19/RG97-virushunter/master/screenshots/1.png)  
+
+![progres drugi deo](https://raw.githubusercontent.com/MATF-RG19/RG97-virushunter/master/screenshots/2.png)  
+
+![progres treci deo](https://raw.githubusercontent.com/MATF-RG19/RG97-virushunter/master/screenshots/3.png)  
+
+
