@@ -1,0 +1,14 @@
+Welcome to the RG97-virushunter wiki!
+
+Leukocit predstavlja playera. Prolazi kroz krvni sud i zadatak mu je da prikupi sve viruse kako bi covek ozdravio, dok su prepreke eritrociti (crvene krvne celije).  
+_Mini disclaimer: Ova ideja je nastala pre epidemije :)_
+
+Zavrseno je otprilike sve sto sam zelela. Prvo sam postavila osvetljenje i kameru. Zatim sam iscrtala leukocit i eritrocite (prepreke), oba oblika su torusi sa malo drugacijim parametrima, dok je virus sfera, ali je podeseno tako da malo lici na virus.  
+
+Na vrhu ekrana se konstantno ispisuje skor u procentima, kada igrac dodje do 100% skor se ne povecava, ali igrica se nastavlja.  
+Razmisljala sam da li u tom trenutku da uklonim pojavljivanje novih virusa, medjutim tada igra ne bi imala smisla.  
+
+Ukoliko se dodirne eritrocit igra se zaustavlja i na ekranu se ispisuje skor i odredjena poruka u zavisnosti od dobijenog broja poena.  
+Boje su vecinom nijanse crvene i roze, jer se nalazimo u krvnom sudu.  
+Igra naravno ubrzava vremenom.  
+Moguce je pauzirati u bilo kom trenutku trajanja igre.  
